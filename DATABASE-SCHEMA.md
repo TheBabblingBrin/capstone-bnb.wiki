@@ -1,0 +1,1 @@
+![DB SCHEMA](https://res.cloudinary.com/degkakjou/image/upload/v1669077903/AirBnB/schema_pjevqa.png)
